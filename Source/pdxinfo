@@ -1,0 +1,6 @@
+name=Last Light
+author=Playdate Workshop
+description=Keep the lighthouse beam on incoming boats to guide them past the reef.
+bundleID=game.lastlight.harborwatch
+version=1.0
+buildNumber=1
